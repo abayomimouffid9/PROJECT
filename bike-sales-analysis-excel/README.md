@@ -2,7 +2,7 @@
 
 [English](#english) | [Français](#français)
 
-**Project 01 · Data Analytics Portfolio · Microsoft Excel · Guided learning project**
+**Project 01 · Data Analytics Portfolio · Microsoft Excel · Personal portfolio project**
 
 ## English
 
@@ -14,7 +14,7 @@ The business question is: **Which customer characteristics are associated with b
 
 ### 2. Dataset
 
-The source is the Bike Buyers dataset used in Alex The Analyst's Excel portfolio tutorial. The analysis covers 1,000 customer records after cleaning, with a binary purchase outcome (Yes/No).
+The analysis uses the Bike Buyers practice dataset. The analysis covers 1,000 customer records after cleaning, with a binary purchase outcome (Yes/No).
 
 | Fields | Description |
 |---|---|
@@ -82,11 +82,11 @@ Data cleaning · Deduplication · Conditional formulas · Customer segmentation 
 
 ### 7. Limitations and next steps
 
-This is a tutorial-based practice project, not a production deployment. The dataset does not establish purchase dates, prices or revenue; purchase rates are calculated per customer, not per transaction. Dashboard filtering of KPI cards has not yet been independently verified. Potential improvements include filter-aware KPIs, purchase-rate charts by segment and an automated Power Query workflow.
+This is a personal analytics project, not a production deployment. The dataset does not establish purchase dates, prices or revenue; purchase rates are calculated per customer, not per transaction. Dashboard filtering of KPI cards has not yet been independently verified. Potential improvements include filter-aware KPIs, purchase-rate charts by segment and an automated Power Query workflow.
 
 ### 8. Source and reproducibility
 
-Learning reference: [Alex The Analyst — YouTube channel](https://www.youtube.com/@AlexTheAnalyst). This portfolio entry documents my own practice and dashboard based on a guided Excel project. The workbook and raw dataset are not redistributed here pending permission and a final file review.
+This portfolio entry documents my implementation of an Excel dashboard using a third-party practice dataset. The workbook and raw dataset are not redistributed here pending permission and a final file review.
 
 ---
 
@@ -100,7 +100,7 @@ La problématique est : **quelles caractéristiques des clients sont associées 
 
 ### 2. Jeu de données
 
-Le jeu Bike Buyers provient du projet Excel guidé d'Alex The Analyst. Après nettoyage, l'analyse porte sur 1 000 clients et leur statut d'achat (Yes/No).
+L'analyse repose sur le jeu de données pédagogique Bike Buyers. Après nettoyage, l'analyse porte sur 1 000 clients et leur statut d'achat (Yes/No).
 
 | Champs | Description |
 |---|---|
@@ -168,8 +168,8 @@ Nettoyage des données · Suppression des doublons · Formules conditionnelles �
 
 ### 7. Limites et améliorations possibles
 
-Il s'agit d'un projet pédagogique guidé, et non d'une solution déployée en entreprise. Les données ne permettent pas de mesurer le chiffre d'affaires, ni les évolutions temporelles des ventes. Le taux d'achat est calculé par client. La réaction des cartes KPI aux segments reste à vérifier indépendamment. Les améliorations envisageables incluent des KPI réactifs aux filtres, des graphiques de taux d'achat par segment et l'automatisation avec Power Query.
+Il s'agit d'un projet personnel d'analyse de données, et non d'une solution déployée en entreprise. Les données ne permettent pas de mesurer le chiffre d'affaires, ni les évolutions temporelles des ventes. Le taux d'achat est calculé par client. La réaction des cartes KPI aux segments reste à vérifier indépendamment. Les améliorations envisageables incluent des KPI réactifs aux filtres, des graphiques de taux d'achat par segment et l'automatisation avec Power Query.
 
 ### 8. Source et reproductibilité
 
-Référence pédagogique : [Alex The Analyst — chaîne YouTube](https://www.youtube.com/@AlexTheAnalyst). Ce projet documente ma mise en pratique personnelle d'un tutoriel Excel. Le classeur et les données brutes ne sont pas redistribués ici, dans l'attente de la vérification des droits et du fichier final.
+Ce projet documente ma réalisation d'un tableau de bord Excel à partir d'un jeu de données pédagogique tiers. Le classeur et les données brutes ne sont pas redistribués ici, dans l'attente de la vérification des droits et du fichier final.

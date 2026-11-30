@@ -15,6 +15,17 @@ An end-to-end Excel analytics project exploring customer purchasing behaviour in
 |---:|---:|---:|---:|
 | 1,000 | 481 | 519 | 48.1% |
 
+### Workbook structure
+
+| Worksheet | Purpose |
+|---|---|
+| `bike_buyers` | Original dataset, preserved as a reference |
+| `working_sheet` | Data cleaning, deduplication and transformations |
+| `pivot_table` | PivotTable calculations and exploratory analysis |
+| `Dashboard` | Charts, KPI cards and interactive slicers |
+
+**Workflow:** Raw data → Data preparation → Analysis → Dashboard
+
 ### Approach
 
 - **Data preparation:** removed 26 duplicate records (1,026 → 1,000), standardised categorical labels and preserved the original dataset.
@@ -50,6 +61,17 @@ Projet d'analyse de données de bout en bout avec Excel, consacré au comporteme
 | Clients | Acheteurs | Non-acheteurs | Taux d'achat |
 |---:|---:|---:|---:|
 | 1 000 | 481 | 519 | 48,1 % |
+
+### Structure du classeur
+
+| Feuille | Rôle |
+|---|---|
+| `bike_buyers` | Conservation des données brutes |
+| `working_sheet` | Nettoyage, suppression des doublons et transformations |
+| `pivot_table` | Calculs par TCD et analyse exploratoire |
+| `Dashboard` | Graphiques, cartes KPI et segments interactifs |
+
+**Flux de traitement :** Données brutes → Préparation → Analyse → Tableau de bord
 
 ### Démarche
 

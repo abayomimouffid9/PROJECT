@@ -4,6 +4,14 @@
 
 **Data Analytics Portfolio — Project 01**
 
+### Dashboard preview / Aperçu du tableau de bord
+
+![Bike Sales Dashboard](Dashboard.png)
+
+[Download the Excel workbook / Télécharger le classeur Excel](Short%20Dashboard%20with%20Excel.xlsx)
+
+**Additional screenshots / Captures complémentaires:** [Raw dataset](Capture%20d%27%C3%A9cran%20du%20dataset.png) · [Working sheet](Capture%20d%27%C3%A9cran%20du%20working_sheet.png) · [PivotTables](Capture%20d%27%C3%A9cran%20des%20TCD.png)
+
 ## English
 
 ### Overview
@@ -47,7 +55,7 @@ The 31–54 age group represents the largest buyer segment. Customers commuting 
 
 **Tools:** Microsoft Excel · IF · COUNT · COUNTIF · PivotTables · PivotCharts · Slicers
 
-**Scope:** Third-party practice dataset; descriptive analysis, not causal inference. Charts use slicers; KPI cards show overall totals. Workbook distribution is pending publication clearance.
+**Scope:** Third-party practice dataset; descriptive analysis, not causal inference. Charts use slicers; KPI cards show overall totals. 
 
 ---
 
@@ -94,4 +102,4 @@ Les 31–54 ans constituent le principal groupe d'acheteurs. Les clients parcour
 
 **Outils :** Microsoft Excel · SI · NB · NB.SI · TCD · Graphiques croisés dynamiques · Segments
 
-**Périmètre :** jeu de données pédagogique tiers ; analyse descriptive, sans conclusion causale. Les graphiques sont filtrables par segments ; les cartes KPI affichent les totaux globaux. La diffusion du classeur reste soumise à autorisation.
+**Périmètre :** jeu de données pédagogique tiers ; analyse descriptive, sans conclusion causale. Les graphiques sont filtrables par segments ; les cartes KPI affichent les totaux globaux. 
